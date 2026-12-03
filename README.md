@@ -1,6 +1,20 @@
 # HEALTH-PERFORMANCE-ANALYSIS
 This project focuses on analyzing healthcare data using microsoft Power BI to uncover meaningful insights into patients demographics, health conditions, treatment method, patients outcomes and treatment cost. The dashboard explores disease distribution across different age groups, genders and regions, evaluates treatment outcome. It uses interactive visualizations, KPI and filters to make data exploration easier and more effective.
 # Health Performance Dashboard
+
+## Table of Content
+[Project Objective](#project-objective)
+
+[Process](#process)
+
+[Project Insights](#project-insight)
+
+[Dashboard](#dashboard)
+
+[Dataset Used](#dataset-used)
+
+[Final Conclusion](#final-conclusion)
+
 ## Project Objective
 The objective of this project is to analyze healthcare data using power BI to identify trends in health conditions, patients demographics, treatment methods, patients outcomeand treatment cost.  The project aims to transform raw health caredata into meaningful insightsthat can support informed decision-making, improve healthcare planning and promote better patient care.
 ## Question the Dashboard Answers
