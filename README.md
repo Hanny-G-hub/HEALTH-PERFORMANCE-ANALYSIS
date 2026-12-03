@@ -45,5 +45,7 @@ The dashboard revealed the following insights
  <img width="936" height="500" alt="dashboard 3" src="https://github.com/user-attachments/assets/d3845ba0-cdc7-4a64-a9c9-99153ab98ea4" />
  <img width="930" height="509" alt="dashboard 2" src="https://github.com/user-attachments/assets/1074764e-681c-4299-a5a7-517bbd8f71c7" />
  
+ ## Dataset Used
+ 
  ## Final Conclusion
 The analysis provides a clear overview of health care data by analyzing patient demographics, disease patterns, treatment outcomes and medical costs. It demonstrates how Power BI can transform raw data into actionable insights to support better healthcare planning and informed decision-making.
