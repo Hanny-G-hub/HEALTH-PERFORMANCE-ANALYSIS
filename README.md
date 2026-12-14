@@ -56,9 +56,10 @@ The dashboard revealed the following insights
 3. Region
     - Rural area has the highest health condition followed by suburban while urban area has the lowest health condition
 ## Dashboard
- <img width="936" height="500" alt="dashboard 3" src="https://github.com/user-attachments/assets/d3845ba0-cdc7-4a64-a9c9-99153ab98ea4" />
- <img width="930" height="509" alt="dashboard 2" src="https://github.com/user-attachments/assets/1074764e-681c-4299-a5a7-517bbd8f71c7" />
- 
+ <img width="941" height="500" alt="{dashph" src="https://github.com/user-attachments/assets/4085ff36-5aa4-49b6-80ce-dacb932477d4" />
+
+ <img width="936" height="510" alt="dashboard 4" src="https://github.com/user-attachments/assets/91bd34a9-b7e2-487a-9df2-c50bc452cbb9" />
+
  ## Dataset Used
  
  <a href="https://github.com/Hanny-G-hub/HEALTH-PERFORMANCE-ANALYSIS/blob/main/Health_Dataset.csv">POWER BI Data</a>
